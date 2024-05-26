@@ -1,4 +1,4 @@
-This is the class system in RGPR. I added a `*` to the attributes that must be private (because they are related to other attributes: if you modify it, you have to modify other attributes).
+This is the class system in RGPR. The "slots" are the class attributes.
 
 
 ## `GPRvirtual` class
