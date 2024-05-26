@@ -17,5 +17,8 @@ pyGPR uses two reference system to display GPR data:
 or local. The trace positions/coordinates are expressed in this system.
 * A local coordinate reference system for 2D or 3D data ploting.
 
+
+'slot' = class attributes
+
 ![crs_units_etc](https://github.com/emanuelhuber/pyGPR/assets/12541363/273d53e5-5921-4835-9e17-9b0ae9c16389)
 
