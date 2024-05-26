@@ -1,3 +1,5 @@
+This is the class system in RGPR.
+
 
 ## `GPRvirtual` class
 
@@ -20,13 +22,10 @@ setClass(
     
     spunit       = "character",  # spatial unit
     crs          = "CRS",        # coordinate reference system of @coord
-    # ? coordref = "numeric",    # coordinates references or "center" or "centroid"
     
-    # removed because GPRcube use dx:  x = "numeric",    # trace position
     xunit        = "character",  # horizontal unit
     xlab         = "character",
-    
-    # removed because GPRcube use dz:  z = "numeric",    # depth/time position (vertical)
+
     zunit        = "character",  # time/depth unit
     zlab         = "character",
     
